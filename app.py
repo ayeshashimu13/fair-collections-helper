@@ -84,7 +84,7 @@ def plan_for(pay_prob, flag):
 # ---------- header ----------
 st.title("🤝 Fair collections helper")
 st.caption(
-    "A demo on public and synthetic data, built by Ayesha Shimu (MSc Data Science, University of Manchester). "
+    "A demo on public and synthetic data, built by Ayesha Akter Shimo (MSc Data Science, University of Manchester). "
     "Not affiliated with any company. No real customer data is used and nothing you type is stored."
 )
 

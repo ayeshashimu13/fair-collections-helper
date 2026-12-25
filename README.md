@@ -102,4 +102,4 @@ Without a key, the app runs on the keyword engine.
 
 Data credit: Yeh, I. (2009). *Default of Credit Card Clients* [Dataset]. UCI Machine Learning Repository, CC BY 4.0. https://doi.org/10.24432/C55S3H
 
-Built by Ayesha Shimu, MSc Data Science, University of Manchester.
+Built by Ayesha Akter Shimo, MSc Data Science, University of Manchester.
