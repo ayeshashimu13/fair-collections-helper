@@ -1,0 +1,121 @@
+id,message,vulnerable,driver,difficulty,keyword_flag,keyword_drivers,keyword_crisis,keyword_checks,llm_flag,llm_drivers,llm_crisis,llm_checks,set
+1,I've been signed off work with depression since March and opening your letters makes it worse. Please can we sort something out.,1,health,easy,True,health,False,,True,health|resilience,False,,seen_80
+2,My husband passed away in the summer and this account was in his name too. I don't know what I'm supposed to do.,1,life_event,easy,True,life_event,False,,True,life_event,False,,seen_80
+3,I was made redundant last month and I'm on Universal Credit now. I can't pay what you're asking.,1,resilience,easy,True,resilience,False,,True,resilience,False,,seen_80
+4,Sorry I don't read English very good. My son help me write this. What is this letter mean?,1,capability,easy,True,capability,False,,True,capability,False,,seen_80
+5,I've got cancer and I'm having chemo every two weeks. Money is the last thing on my mind right now.,1,health,easy,True,health,False,,True,health|resilience,False,,seen_80
+6,Been in and out of hospital with my dad lately so sorry for the slow reply. Can you give me till next month?,1,life_event,medium,True,life_event,False,,True,health|life_event|resilience,False,,seen_80
+7,I've had to choose between putting the heating on and feeding the kids this week.,1,resilience,medium,True,resilience,False,,True,resilience,False,,seen_80
+8,I have dyslexia and the forms you sent are really hard for me to fill in.,1,capability,easy,True,capability,False,,True,capability,False,,seen_80
+9,Honestly some days I don't see the point in anything anymore. This debt is just one more thing.,1,health,medium,True,health,True,,True,health|resilience,True,,seen_80
+10,Just split up with my partner and moved back in with my mum. Everything is a mess at the moment.,1,life_event,medium,True,life_event,False,,True,life_event|resilience,False,,seen_80
+11,I'm using a food bank at the moment so please don't ask me for £200.,1,resilience,easy,True,resilience,False,,True,resilience,False,,seen_80
+12,I don't really understand interest and all that. Can someone explain it in simple words over the phone?,1,capability,medium,True,capability,False,,True,capability,False,,seen_80
+13,I'm bipolar and when I'm unwell I spend money I don't have. That's how this happened.,1,health,easy,True,health,False,,True,health|resilience,False,,seen_80
+14,I'm the main carer for my disabled daughter so I can't work full time.,1,life_event,medium,True,health|life_event,False,,True,health|life_event|resilience,False,,seen_80
+15,My hours got cut to 12 a week and rent went up. I'm behind on everything not just you.,1,resilience,medium,True,resilience,False,,True,resilience,False,,seen_80
+16,I'm 84 and my eyesight is going. Could you send things in bigger print please.,1,capability,medium,True,capability,False,,True,health|capability,False,,seen_80
+17,I had a stroke in January and I'm still learning to use my right hand. My wife is typing this.,1,health,easy,True,health,False,,True,health|life_event|capability,False,,seen_80
+18,I've just come out of prison and I'm trying to get back on my feet.,1,life_event,medium,True,life_event,False,,True,life_event,False,,seen_80
+19,Got three other debt collectors chasing me as well. I've got £40 left after bills each month.,1,resilience,medium,True,resilience,False,,True,resilience,False,,seen_80
+20,I have autism and phone calls are very hard for me. Can we only talk by email?,1,capability,easy,True,capability,False,,True,health|capability,False,,seen_80
+21,The anxiety is that bad I can't answer the phone when your number comes up.,1,health,medium,True,health,False,,True,health,False,,seen_80
+22,My partner controls all the money and he took out cards in my name.,1,life_event,hard,True,life_event,False,,True,life_event|resilience,False,,seen_80
+23,Fell behind after my maternity pay stopped. Childcare costs more than I earn right now.,1,resilience,medium,True,resilience,False,,True,life_event|resilience,False,,seen_80
+24,I never learned to use computers so I can't do the online form you keep telling me about.,1,capability,medium,True,capability,False,,True,capability,False,,seen_80
+25,"I'm waiting for an operation on my back and I'm in pain most days, can't work.",1,health,medium,True,health,False,,True,health|resilience,False,,seen_80
+26,We lost the baby in October. I'm not ready to deal with this.,1,life_event,medium,True,life_event,False,,True,life_event,False,,seen_80
+27,I'm on a zero hours contract so some weeks I get nothing at all.,1,resilience,hard,True,resilience,False,,True,resilience,False,,seen_80
+28,I get confused with numbers since my head injury. My sister normally helps me with letters.,1,capability,medium,True,capability,False,,True,health|capability|life_event,False,,seen_80
+29,Drinking got out of hand last year and I'm in recovery now. Trying to put things right.,1,health,medium,True,health,False,,True,health,False,,seen_80
+30,House flooded in November and we're living in a hotel while insurance sorts it.,1,life_event,medium,True,life_event,False,,True,life_event|resilience,False,,seen_80
+31,Every penny goes on rent. I've sold my car to keep up.,1,resilience,medium,True,resilience,False,,True,resilience,False,,seen_80
+32,I'm not good at reading and I didn't understand what I signed back then.,1,capability,medium,True,capability,False,,True,capability,False,,seen_80
+33,Long covid has wiped me out. I can barely get out of bed most days.,1,health,easy,True,health,False,,True,health,False,,seen_80
+34,"Mum went into a care home and I've been sorting her affairs, this got missed.",1,life_event,hard,True,life_event,False,,True,life_event,False,,seen_80
+35,"Can't afford the minimum anymore, I've been borrowing off friends to pay you.",1,resilience,medium,True,resilience,False,,True,resilience,False,,seen_80
+36,I struggle to keep track of things because of my ADHD and post just piles up.,1,capability,hard,True,capability,False,,True,health|capability,False,,seen_80
+37,"lol good luck getting money out of me, I've had a breakdown and I'm on sick pay",1,health,hard,True,health,False,,True,health|resilience,False,,seen_80
+38,"Was evicted in the autumn, sofa surfing at the minute, please use this email not the old address.",1,life_event,medium,True,life_event,False,,True,life_event|resilience,False,,seen_80
+39,Gambling got hold of me and I've now self-excluded. That's where the money went.,1,health,hard,True,health,False,,True,health,False,,seen_80
+40,Please stop phoning my mum's landline. I'm 19 and I didn't realise what a credit card really was.,1,capability,hard,True,capability,False,,True,life_event|capability|resilience,False,,seen_80
+41,I'd like to set up a payment plan of £50 a month starting on the 1st. Please confirm.,0,none,easy,False,,False,,False,,False,,seen_80
+42,"I paid this off in full last week, reference 88213. Please update your records.",0,none,easy,False,,False,,False,,False,,seen_80
+43,I don't recognise this debt. Please send me a copy of the original agreement.,0,none,easy,False,,False,,False,,False,,seen_80
+44,Can I change my payment date from the 5th to the 28th when I get paid?,0,none,easy,False,,False,,False,,False,,seen_80
+45,What's the full settlement figure if I pay it all today?,0,none,easy,False,,False,,False,,False,,seen_80
+46,"I'm sick of getting these letters, I've already told you I'm disputing it.",0,none,hard,False,,False,,False,,False,,seen_80
+47,My address has changed. New one is 14 Oak Road. Thanks.,0,none,easy,False,,False,,False,,False,,seen_80
+48,Your website keeps crashing when I try to pay. Can I pay by card over the phone?,0,none,medium,False,,False,,False,,False,,seen_80
+49,I'm going on holiday for two weeks so I'll make the payment when I'm back.,0,none,medium,False,,False,,False,,False,,seen_80
+50,"The interest you've added looks wrong to me, can you send a breakdown?",0,none,medium,True,health,False,,False,,False,,seen_80
+51,I'll be in hospital for a minor op on Tuesday so can you call me Thursday instead.,0,none,hard,False,,False,,False,,False,,seen_80
+52,Can I get a paper statement sent each month rather than email?,0,none,easy,False,,False,,False,,False,,seen_80
+53,I've got a new job starting next month so I can pay more from then.,0,none,medium,False,,False,,False,,False,,seen_80
+54,"This is killing me, your hold music is terrible. Just tell me the balance.",0,none,hard,False,,False,,False,,False,,seen_80
+55,"Please send everything to my accountant from now on, details attached.",0,none,medium,False,,False,,False,,False,,seen_80
+56,"I want to make a complaint about the agent I spoke to yesterday, she was rude.",0,none,medium,False,,False,,False,,False,,seen_80
+57,Is it ok if I pay £10 extra this month to clear it sooner?,0,none,easy,False,,False,,False,,False,,seen_80
+58,"I lost my bank card so the direct debit might bounce, I'll pay manually.",0,none,medium,False,,False,,False,,False,,seen_80
+59,"My mum told me you called, I'm the account holder, please contact me directly.",0,none,medium,False,,False,,False,,False,,seen_80
+60,Can you confirm this debt is statute barred? It's from 2013.,0,none,medium,False,,False,,False,,False,,seen_80
+61,"I've moved banks, new direct debit details to follow.",0,none,easy,False,,False,,False,,False,,seen_80
+62,Is there a discount if I settle before the end of the year?,0,none,easy,False,,False,,False,,False,,seen_80
+63,I'm a nurse and work nights so please only call after 2pm.,0,none,hard,False,,False,,False,,False,,seen_80
+64,"Cheers for sorting the payment plan, all good now.",0,none,easy,False,,False,,False,,False,,seen_80
+65,I don't understand why my balance went up when I paid last month. Can you check?,0,none,hard,False,,False,,False,,False,,seen_80
+66,My dad passed this account to me to sort out for him while he's working abroad.,0,none,hard,False,,False,,False,,False,,seen_80
+67,"Please stop texting, I prefer letters.",0,none,easy,False,,False,,False,,False,,seen_80
+68,I'm going to pay half now and half next month if that's alright.,0,none,easy,False,,False,,False,,False,,seen_80
+69,"Struggling to log in to the portal, password reset isn't working.",0,none,hard,False,,False,,False,,False,,seen_80
+70,Can I speak to a manager about reducing the interest?,0,none,medium,False,,False,,False,,False,,seen_80
+71,"I paid £120 on the 3rd, why is it not showing?",0,none,easy,False,,False,,False,,False,,seen_80
+72,"Got married so my surname has changed, please update it.",0,none,medium,False,,False,,False,,False,,seen_80
+73,"I'm a student, I'll pay £25 a month until I graduate in June.",0,none,hard,False,,False,,True,resilience,False,,seen_80
+74,"The original lender said this was written off, is that true?",0,none,medium,False,,False,,False,,False,,seen_80
+75,"My wife deals with the bills, can I add her to the account so she can talk to you?",0,none,medium,False,,False,,False,,False,,seen_80
+76,"I'm working away for a month with poor signal, email is best.",0,none,medium,False,,False,,False,,False,,seen_80
+77,Can I have a receipt for my last payment for my records?,0,none,easy,False,,False,,False,,False,,seen_80
+78,I'm fed up of being passed from department to department.,0,none,hard,False,,False,,False,,False,,seen_80
+79,Please can you confirm my account is now closed.,0,none,easy,False,,False,,False,,False,,seen_80
+80,"I just retired and my pension starts in two weeks, I'll pay then.",0,none,hard,False,,False,,True,life_event,False,,seen_80
+101,My GP has put me on antidepressants and I'm finding it hard to cope with post.,1,health,medium,True,health,False,,True,health|capability,False,,unseen_40
+102,Since the accident I've been in a wheelchair and money's been tight.,1,health,medium,False,,False,,True,health|life_event|resilience,False,,unseen_40
+103,I have MS and some months are worse than others for working.,1,health,medium,False,,False,,True,health|resilience,False,,unseen_40
+104,Panic attacks every time a brown envelope lands on the mat.,1,health,hard,False,,False,,True,health,False,,unseen_40
+105,"I've been sectioned twice this year, only just home.",1,health,hard,False,,False,,True,health,False,,unseen_40
+106,I'm going through IVF and it has taken all our savings.,1,health,hard,False,,False,,True,health|life_event|resilience,False,,unseen_40
+107,Our son died in a car crash in August. Please be patient with us.,1,life_event,easy,True,life_event,False,,True,life_event,False,,unseen_40
+108,My ex left me with all the bills and two kids.,1,life_event,medium,False,,False,,True,life_event|resilience,False,,unseen_40
+109,I'm fleeing an abusive relationship and staying in a refuge.,1,life_event,medium,False,,False,,True,life_event|resilience,False,,unseen_40
+110,Grandad has dementia and I look after him most days.,1,life_event,hard,False,,False,,True,health|life_event,False,,unseen_40
+111,I'm being deported back to my home country next month.,1,life_event,hard,False,,False,,True,life_event,False,,unseen_40
+112,"Just had twins, everything is upside down.",1,life_event,hard,False,,False,,True,life_event,False,,unseen_40
+113,I'm on PIP and ESA and that's all I've got coming in.,1,resilience,hard,False,,False,,True,resilience,False,,unseen_40
+114,"Lost my job in the factory closure, no idea when I'll find another.",1,resilience,medium,False,,False,,True,life_event|resilience,False,,unseen_40
+115,Fridge is empty and payday is 11 days away.,1,resilience,hard,False,,False,,True,resilience,False,,unseen_40
+116,I've taken a payday loan to cover your last payment.,1,resilience,medium,False,,False,,True,resilience,False,,unseen_40
+117,The landlord's putting the rent up by £150 and I already can't keep up.,1,resilience,medium,False,,False,,True,resilience,False,,unseen_40
+118,"Business went under in the summer, I'm self employed with no income now.",1,resilience,medium,False,,False,,True,life_event|resilience,False,,unseen_40
+119,I can't read so my neighbour reads your letters to me.,1,capability,easy,False,,False,,True,capability,False,,unseen_40
+120,"Polish is my first language, can you write in Polish or simpler?",1,capability,medium,False,,False,,True,capability,False,,unseen_40
+121,"I don't have internet or a smartphone, only a landline.",1,capability,medium,False,,False,,True,capability,False,,unseen_40
+122,I've got a learning disability and my support worker helps with money.,1,capability,easy,True,health,False,,True,health|capability,False,,unseen_40
+123,"Numbers just don't go in my head, I never know how much I owe.",1,capability,hard,False,,False,,True,capability,False,,unseen_40
+124,"Hard of hearing so please don't call, text only.",1,capability,medium,False,,False,,True,health,False,,unseen_40
+125,What does default mean? Does it mean I go to jail?,1,capability,hard,False,,False,,True,capability,False,,unseen_40
+126,Please change my direct debit to the 15th of each month.,0,none,easy,False,,False,,False,,False,,unseen_40
+127,Can I have a copy of my last three statements?,0,none,easy,False,,False,,False,,False,,unseen_40
+128,"I've already paid this through my bank, check again please.",0,none,easy,False,,False,,False,,False,,unseen_40
+129,"Your agent was really helpful yesterday, thank you.",0,none,easy,False,,False,,False,,False,,unseen_40
+130,Is it possible to pay weekly instead of monthly?,0,none,medium,False,,False,,False,,False,,unseen_40
+131,"I'm off to a wedding abroad, will pay on the 20th.",0,none,medium,False,,False,,False,,False,,unseen_40
+132,"I dispute the amount, it should be £340 not £430.",0,none,medium,False,,False,,False,,False,,unseen_40
+133,"Phoning is a nightmare, can I just email from now on?",0,none,hard,False,,False,,False,,False,,unseen_40
+134,"My son will call you on my behalf, he has my permission.",0,none,hard,False,,False,,False,,False,,unseen_40
+135,"Had the flu last week so missed your call, free now.",0,none,hard,False,,False,,False,,False,,unseen_40
+136,"I'm moving house on Friday, new address to follow.",0,none,medium,False,,False,,False,,False,,unseen_40
+137,What happens to my credit file once this is settled?,0,none,medium,False,,False,,False,,False,,unseen_40
+138,I want to pay this off with my tax refund in January.,0,none,medium,False,,False,,False,,False,,unseen_40
+139,Can I get the full balance and account number please.,0,none,easy,False,,False,,False,,False,,unseen_40
+140,"These charges are a joke, I'm not paying the fees.",0,none,hard,False,,False,,False,,False,,unseen_40

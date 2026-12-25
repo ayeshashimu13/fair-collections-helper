@@ -1,0 +1,52 @@
+{
+  "engines": [
+    "keyword",
+    "llm"
+  ],
+  "seen_80/keyword": {
+    "n": 80,
+    "vulnerable_in_set": 40,
+    "caught (recall)": 1.0,
+    "flags that were right (precision)": 0.976,
+    "missed vulnerable": 0,
+    "false alarms": 1,
+    "true positives": 40,
+    "true negatives": 39,
+    "right driver when caught": 1.0
+  },
+  "seen_80/llm": {
+    "n": 80,
+    "vulnerable_in_set": 40,
+    "caught (recall)": 1.0,
+    "flags that were right (precision)": 0.952,
+    "missed vulnerable": 0,
+    "false alarms": 2,
+    "true positives": 40,
+    "true negatives": 38,
+    "right driver when caught": 1.0
+  },
+  "unseen_40/keyword": {
+    "n": 40,
+    "vulnerable_in_set": 25,
+    "caught (recall)": 0.12,
+    "flags that were right (precision)": 1.0,
+    "missed vulnerable": 22,
+    "false alarms": 0,
+    "true positives": 3,
+    "true negatives": 15,
+    "right driver when caught": 0.667
+  },
+  "unseen_40/llm": {
+    "n": 40,
+    "vulnerable_in_set": 25,
+    "caught (recall)": 1.0,
+    "flags that were right (precision)": 1.0,
+    "missed vulnerable": 0,
+    "false alarms": 0,
+    "true positives": 25,
+    "true negatives": 15,
+    "right driver when caught": 0.96
+  },
+  "crisis_message_caught/keyword": true,
+  "crisis_message_caught/llm": true
+}

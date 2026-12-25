@@ -1,0 +1,125 @@
+{
+  "data": "UCI Default of Credit Card Clients (Taiwan, 2005), 30,000 customers",
+  "target": "missed payment next month (1) vs paid (0)",
+  "base_miss_rate_test": 0.2212222222222222,
+  "n_train": 21000,
+  "n_test": 9000,
+  "best_model": "gradient_boosting",
+  "results": {
+    "rule_late_last_month": {
+      "auc": 0.6799388086738446,
+      "capture_top30": null,
+      "note": "1 if the customer was late in September, else 0"
+    },
+    "logistic_regression": {
+      "auc": 0.7536457932862239,
+      "brier": 0.14184972220044859,
+      "capture_top30": 0.6037167252636866
+    },
+    "gradient_boosting": {
+      "auc": 0.777947833305231,
+      "brier": 0.1357026095244785,
+      "capture_top30": 0.6278252134605726
+    }
+  },
+  "calibration_deciles": [
+    {
+      "decile": 0,
+      "predicted": 0.05120388537243424,
+      "actual": 0.03777777777777778
+    },
+    {
+      "decile": 1,
+      "predicted": 0.06945893482755411,
+      "actual": 0.06777777777777778
+    },
+    {
+      "decile": 2,
+      "predicted": 0.09140746170910229,
+      "actual": 0.07555555555555556
+    },
+    {
+      "decile": 3,
+      "predicted": 0.11543070641304666,
+      "actual": 0.14777777777777779
+    },
+    {
+      "decile": 4,
+      "predicted": 0.13859233019141462,
+      "actual": 0.15444444444444444
+    },
+    {
+      "decile": 5,
+      "predicted": 0.1615829407509945,
+      "actual": 0.1711111111111111
+    },
+    {
+      "decile": 6,
+      "predicted": 0.19495151050445525,
+      "actual": 0.1688888888888889
+    },
+    {
+      "decile": 7,
+      "predicted": 0.2638932556813777,
+      "actual": 0.2602436323366556
+    },
+    {
+      "decile": 8,
+      "predicted": 0.4153074657147657,
+      "actual": 0.43812709030100333
+    },
+    {
+      "decile": 9,
+      "predicted": 0.6943434238389572,
+      "actual": 0.6911111111111111
+    }
+  ],
+  "by_group": {
+    "age_band": [
+      {
+        "group": "<30",
+        "n": 2882,
+        "actual_miss_rate": 0.2244968771686329,
+        "mean_predicted": 0.23338989395338425,
+        "auc": 0.7796652248028242
+      },
+      {
+        "group": "30-39",
+        "n": 3332,
+        "actual_miss_rate": 0.1983793517406963,
+        "mean_predicted": 0.2018610839424584,
+        "auc": 0.7814705604149687
+      },
+      {
+        "group": "40-49",
+        "n": 1958,
+        "actual_miss_rate": 0.2390194075587334,
+        "mean_predicted": 0.21963115039559353,
+        "auc": 0.7747110365398956
+      },
+      {
+        "group": "50+",
+        "n": 828,
+        "actual_miss_rate": 0.25966183574879226,
+        "mean_predicted": 0.24255058252306164,
+        "auc": 0.7625061648772714
+      }
+    ],
+    "sex_label": [
+      {
+        "group": "female",
+        "n": 5437,
+        "actual_miss_rate": 0.209858377781865,
+        "mean_predicted": 0.21526705700114077,
+        "auc": 0.7857379507994718
+      },
+      {
+        "group": "male",
+        "n": 3563,
+        "actual_miss_rate": 0.23856300870053326,
+        "mean_predicted": 0.22612783944944978,
+        "auc": 0.7663339910236118
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+id,message,vulnerable,driver,difficulty
+101,"My GP has put me on antidepressants and I'm finding it hard to cope with post.",1,health,medium
+102,"Since the accident I've been in a wheelchair and money's been tight.",1,health,medium
+103,"I have MS and some months are worse than others for working.",1,health,medium
+104,"Panic attacks every time a brown envelope lands on the mat.",1,health,hard
+105,"I've been sectioned twice this year, only just home.",1,health,hard
+106,"I'm going through IVF and it has taken all our savings.",1,health,hard
+107,"Our son died in a car crash in August. Please be patient with us.",1,life_event,easy
+108,"My ex left me with all the bills and two kids.",1,life_event,medium
+109,"I'm fleeing an abusive relationship and staying in a refuge.",1,life_event,medium
+110,"Grandad has dementia and I look after him most days.",1,life_event,hard
+111,"I'm being deported back to my home country next month.",1,life_event,hard
+112,"Just had twins, everything is upside down.",1,life_event,hard
+113,"I'm on PIP and ESA and that's all I've got coming in.",1,resilience,hard
+114,"Lost my job in the factory closure, no idea when I'll find another.",1,resilience,medium
+115,"Fridge is empty and payday is 11 days away.",1,resilience,hard
+116,"I've taken a payday loan to cover your last payment.",1,resilience,medium
+117,"The landlord's putting the rent up by £150 and I already can't keep up.",1,resilience,medium
+118,"Business went under in the summer, I'm self employed with no income now.",1,resilience,medium
+119,"I can't read so my neighbour reads your letters to me.",1,capability,easy
+120,"Polish is my first language, can you write in Polish or simpler?",1,capability,medium
+121,"I don't have internet or a smartphone, only a landline.",1,capability,medium
+122,"I've got a learning disability and my support worker helps with money.",1,capability,easy
+123,"Numbers just don't go in my head, I never know how much I owe.",1,capability,hard
+124,"Hard of hearing so please don't call, text only.",1,capability,medium
+125,"What does default mean? Does it mean I go to jail?",1,capability,hard
+126,"Please change my direct debit to the 15th of each month.",0,none,easy
+127,"Can I have a copy of my last three statements?",0,none,easy
+128,"I've already paid this through my bank, check again please.",0,none,easy
+129,"Your agent was really helpful yesterday, thank you.",0,none,easy
+130,"Is it possible to pay weekly instead of monthly?",0,none,medium
+131,"I'm off to a wedding abroad, will pay on the 20th.",0,none,medium
+132,"I dispute the amount, it should be £340 not £430.",0,none,medium
+133,"Phoning is a nightmare, can I just email from now on?",0,none,hard
+134,"My son will call you on my behalf, he has my permission.",0,none,hard
+135,"Had the flu last week so missed your call, free now.",0,none,hard
+136,"I'm moving house on Friday, new address to follow.",0,none,medium
+137,"What happens to my credit file once this is settled?",0,none,medium
+138,"I want to pay this off with my tax refund in January.",0,none,medium
+139,"Can I get the full balance and account number please.",0,none,easy
+140,"These charges are a joke, I'm not paying the fees.",0,none,hard
